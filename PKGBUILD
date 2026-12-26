@@ -17,7 +17,6 @@ depends=(
   bzip2
   fontconfig
   freetype2
-  gcc-libs
   glibc
   glib2
   gtk4
@@ -25,6 +24,7 @@ depends=(
   libx11
   harfbuzz
   libadwaita
+  libglvnd
   libpng
   oniguruma
   pixman

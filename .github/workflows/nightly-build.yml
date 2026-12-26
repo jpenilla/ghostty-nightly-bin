@@ -42,8 +42,8 @@ jobs:
           pacman -Syu --noconfirm
           pacman -S --noconfirm \
             git python curl zstd zig pandoc-cli blueprint-compiler \
-            bzip2 fontconfig freetype2 gcc-libs glibc glib2 gtk4 gtk4-layer-shell \
-            libx11 harfbuzz libadwaita libpng oniguruma pixman wayland zlib
+            bzip2 fontconfig freetype2 glibc glib2 gtk4 gtk4-layer-shell \
+            libx11 harfbuzz libadwaita libglvnd libpng oniguruma pixman wayland zlib
 
       - name: Checkout repository
         uses: actions/checkout@v7
